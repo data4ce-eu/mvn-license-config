@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>eu.data4ce.maven.license</groupId>
+    <artifactId>maven-license-config-plain</artifactId>
+    <version>0.99.0</version>
+    <packaging>pom</packaging>
+
+    <licenses>
+        <license>
+            <name>Creative Commons CC0 1.0 Universal</name>
+            <url>https://creativecommons.org/publicdomain/zero/1.0/</url>
+        </license>
+    </licenses>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.codehaus.mojo</groupId>
+                    <artifactId>license-maven-plugin</artifactId>
+                    <executions>
+                        <execution>
+                            <id>generate-and-check-licences</id>
+                            <phase>generate-resources</phase>
+                            <goals>
+                                <goal>add-third-party</goal>
+                                <goal>aggregate-add-third-party</goal>
+                            </goals>
+                            <!-- A placeholder to be temporarily replaced by the pluginManagement configuration -->
+                            <!--eu.data4ce.maven.license.rules-->
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+
+</project>
