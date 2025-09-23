@@ -63,9 +63,7 @@ To force the usage of dependencies you only admit you need to make the following
 
 ### Parent preparation
 1. Clone this repository and cd to its working directory
-1. Run `mvn initialize` to inject all the rules into the modules' pom.xml files
-1. cd to the project's module which you want to use as your project's parent to imply maven license plugin usage of
-1. Run `mvn install` to install the respective pom.xml into your local repository or `mvn deploy` to push to your organization's one
+1. Run `mvn install` to install the pom.xml files into your local repository or `mvn deploy` to push to your organization's one
 
 ### Use in your project
 In your project's root pom.xml make the following changes:
